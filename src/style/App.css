@@ -406,37 +406,6 @@ h2 {
   font-weight: bold;
 }
 
-.supporter-logo {
-  height: 120px;
-  flex-shrink: 1;
-}
-
-.banner {
-  width: 100%;
-  max-width: 1200px;
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 2em;
-  padding-bottom: 100px;
-}
-
-.banner-header {
-  font-size: 2em;
-  margin-bottom: 40px;
-  text-align: center;
-}
-
-.supporter-logos {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  flex: 1;
-  flex-shrink: 1;
-}
-.support-logo {
-  flex-shrink: 1;
-}
-
 .section-four-header {
   margin: 0;
   padding: 0;
@@ -446,12 +415,6 @@ h2 {
 }
 
 @media only screen and (max-width: 1050px) {
-  .supporter-logos {
-    padding: 0px 80px;
-  }
-  .supporter-logo {
-    height: 80px;
-  }
   .section-three-content {
     display: flex;
     flex-direction: column;
@@ -459,18 +422,6 @@ h2 {
 }
 
 @media only screen and (max-width: 600px) {
-  .supporter-logos {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 42px;
-    padding: none;
-  }
-  .banner {
-    padding-bottom: 80px;
-    justify-content: center;
-    align-items: center;
-  }
   .section-two-header {
     text-align: center;
   }

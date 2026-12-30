@@ -1,6 +1,5 @@
 import NavBar from "/src/components/Navbar.jsx"
 import Footer from "/src/components/Footer.jsx"
-import Banner from "/src/components/Banner.jsx"
 import ScrollToTop from './ScrollToTop'
 import "/src/style/network.css"
 import { Fade } from "react-awesome-reveal"
@@ -35,7 +34,6 @@ function Network() {
                     </div>
                 </div>
             </div>
-        <Banner />
         
         <div className="infoTemp">
             <div className="infoContent">

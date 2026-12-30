@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import '/src/style/App.css'
 import NavBar from './Navbar'
 import Footer from "./Footer"
-import Banner from './Banner'
 import ScrollToTop from './ScrollToTop'
 import Fade from "react-awesome-reveal"
 function App() {
@@ -33,7 +32,6 @@ function App() {
         <img className="section-one-image" id="up" src="/assets/index-image-ai.webp" alt="AI Illustration" />
       </div>
     </div>
-    <Banner />
     <div className="section-two">
   <div className="section-two-content">
     <Fade>
